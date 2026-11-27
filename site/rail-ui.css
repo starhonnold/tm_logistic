@@ -1,0 +1,71 @@
+/* Controls repeat the profiles of a ticket edge, a station signal and a turnout. */
+:root{--rail-navy:#18377f;--signal:#bded87;--rail-steel:#647a72}
+.button,.header-contact,.messengers a,.text-link,.tm-wagon-turn,.menu-toggle,.close,.route-tabs button,.service-rows summary,.tm-wagon-switch span{
+  transition:background-color .22s,color .22s,box-shadow .22s,transform .22s,border-color .22s;
+}
+.button,.header-contact{
+  position:relative;border-radius:3px;gap:33px;
+  background-image:linear-gradient(90deg,transparent calc(100% - 43px),#ffffff21 calc(100% - 43px));
+}
+.button:after,.header-contact:after{content:"";position:absolute;right:42px;top:5px;bottom:5px;border-left:1px dashed currentColor;opacity:.55;pointer-events:none}
+.button {padding-left:21px;padding-right:15px;min-height:48px;box-shadow:inset 0 -3px #0d3391}
+.button.blue:hover,.button.blue:focus-visible{background-color:#143eae;box-shadow:inset 0 -4px #0b2677,0 3px 0 #bcc9dc}
+.button.blue:active{transform:translateY(2px);box-shadow:inset 0 -1px #0b2677}
+.button .arrow,.header-contact .arrow{transform:rotate(0deg)}.button:hover .arrow,.header-contact:hover .arrow{transform:translateX(2px)}
+.header-contact{min-height:44px;padding-inline:16px 12px;background-color:#eef3eb}.header-contact:hover{background-color:#deeadf}
+.text-link,.messengers a{border:1px solid #b8c6bd;border-radius:3px;padding:9px 12px;background:#fff;color:var(--ink);min-height:42px}
+.text-link:before,.messengers a:before,.tm-wagon-switch span:before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:#739180;box-shadow:inset 0 0 0 1px #173b3645}
+.text-link:hover,.messengers a:hover,.copy:hover{border-color:#496256;background:#eaf1e5}
+.text-link:hover:before,.messengers a:hover:before{background:#42a15b}
+.desktop-nav a{position:relative;padding-block:10px}.desktop-nav a:after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;transform-origin:left;transform:scaleX(0);background:var(--blue);transition:transform .25s}
+.desktop-nav a:hover:after,.desktop-nav a[aria-current="location"]:after{transform:scaleX(1)}
+.menu-toggle{border:1px solid #bccbbf;border-radius:4px;justify-items:center;background:#eef3e9}
+.menu-toggle span,.menu-toggle span:last-child{justify-self:center;width:23px}.menu-toggle:hover,.close:hover{background:#dce9d8}
+.close{border-radius:4px;border:1px solid #b9c7bb;box-shadow:inset 0 -2px #b9c7bb}
+.route-tabs button{position:relative;padding-left:25px}.route-tabs button:before{content:"";position:absolute;left:3px;top:50%;width:10px;height:10px;transform:translateY(-50%);border:2px solid #819289;background:#f8fbf6;border-radius:50%}
+.route-tabs button[aria-selected="true"]:before{background:#2353d4;border-color:#2353d4;box-shadow:0 0 0 3px #d6e4ff}
+.route-tabs button:hover{background-color:#edf2e9}
+.route-strip{position:absolute;inset:auto 14px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.route-strip .photo-label{position:static;border-radius:3px;padding:9px 13px}
+.route-trace{width:126px;border-radius:3px;background:#f8fbf1ed;box-shadow:0 1px 6px #163f2a24}
+.route-trace path{fill:none;stroke-width:2.5}.trace-base{stroke:#a9b9ad}.trace-ink{stroke:var(--blue);stroke-dasharray:1}
+.route-trace circle{fill:#fff;stroke:var(--blue);stroke-width:2}
+.service-rail{display:block;width:min(100%,250px);height:auto;margin:0 0 18px}
+.service-car{transform:translateX(var(--car-x,0px));transition:transform .65s cubic-bezier(.23,.82,.26,1)}
+.service-rows summary span{width:30px;height:19px;background:linear-gradient(#a0b4a4,#a0b4a4) center/100% 2px no-repeat;position:relative}
+.service-rows summary span:before{content:"";position:absolute;left:0;top:9px;width:24px;height:2px;transform-origin:3px center;transform:rotate(-30deg);background:var(--blue);transition:transform .25s}
+.service-rows summary span:after{content:"";position:absolute;left:0;top:6px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.service-rows [open] summary span{background-size:100% 2px}.service-rows [open] summary span:before{transform:rotate(0)}
+.service-rows summary:hover{color:var(--blue)}
+.tm-wagon-switch{border-radius:5px;padding:4px;gap:3px}
+.tm-wagon-switch span{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:3px;min-height:44px}
+.tm-wagon-switch input:checked + span:before{background:var(--signal)}
+.tm-wagon-turn{border-radius:5px;box-shadow:inset 0 -2px #bdcbbb;background:#f7faf3}
+.tm-wagon-turn:active,.close:active{box-shadow:none;transform:translateY(2px)}
+.field-progress{display:flex;gap:5px;margin-bottom:15px}.field-progress i{height:3px;background:#d8e1d7;flex:1;transition:background .2s}.field-progress i.filled{background:#23794f}
+.form-status:not(:empty){border-left:3px solid #508565;background:#eef5e9;padding:9px 12px}
+footer .legal summary:hover{color:var(--blue)}
+.site-progress{position:fixed;z-index:12;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),#23786e);transform-origin:left;pointer-events:none;transform:scaleX(0)}
+@media(max-width:700px){
+  .route-tabs button,.route-tabs button:last-child{padding-left:21px}.route-tabs button:before{left:8px;width:6px;height:6px;border-width:1px}
+  .route-tabs button[aria-selected="true"]:before{background:#dcf69f;border-color:#dcf69f;box-shadow:none}
+  .route-tabs button[aria-selected="true"]:hover{background:var(--blue)}
+  .service-rail{width:180px;margin:0 0 9px}.route-trace{width:106px}
+  .button{min-height:46px}.navigation-sheet nav a:after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#729687;margin:0 0 .12em .5em}
+  .tm-wagon-switch span{padding-inline:9px}.menu-toggle{display:grid}
+}
+@media(prefers-reduced-motion:reduce){.site-progress{display:none}.service-car{transition:none}}
+.route-photo{touch-action:pan-y}
+@media(prefers-reduced-motion:no-preference){
+  .route-photo img{translate:0 var(--rail-photo-shift,0%);scale:1.06}
+  dialog[open]{animation:station-panel-in .23s cubic-bezier(.2,.7,.2,1) both}
+  .form-status:not(:empty){animation:station-stamp .24s ease-out}
+  .service-rows details[open] summary{color:#1c4a3b}
+  .brand:hover img{animation:rail-mark .35s ease-out}
+  .route-trace{transition:background .25s}.route-photo:hover .route-trace{background:#fffff6}
+  @keyframes station-panel-in{from{opacity:.4;translate:0 10px}to{opacity:1;translate:0 0}}
+  @keyframes station-stamp{from{opacity:.3;translate:0 3px}to{opacity:1;translate:0 0}}
+  @keyframes rail-mark{45%{transform:translateX(3px)}}
+}
+.service-section{background-image:linear-gradient(115deg,transparent 0 79%,#c9d6c72b 79% 79.22%,transparent 79.22% 80%,#c9d6c72b 80% 80.22%,transparent 80.22%)}
+.about-grid>div{border-left:2px solid #c4d4ec;padding-left:clamp(12px,1.5vw,26px)}

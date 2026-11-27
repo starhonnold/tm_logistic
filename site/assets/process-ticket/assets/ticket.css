@@ -1,0 +1,16 @@
+@font-face{font-family:Golos;src:url(golos-text.woff2);font-weight:400 900}
+@font-face{font-family:Plex;src:url(ibm-plex-mono.woff2)}
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent;overflow:hidden}
+#dispatch{width:100vw;height:31.42857vw;position:relative;container-type:inline-size}
+.clip{position:absolute;inset:0;overflow:hidden}
+.ticket{display:grid;grid-template-columns:13% 1fr;position:absolute;inset:.6cqw 1cqw 1.6cqw .6cqw;background:#fffdf2;color:#172c36;border-radius:1.4cqw;box-shadow:0 .5cqw .8cqw #20372c32;mask:radial-gradient(circle at 13% 0,transparent 0 1.2cqw,#000 1.4cqw) top/100% 51% no-repeat,radial-gradient(circle at 13% 100%,transparent 0 1.2cqw,#000 1.4cqw) bottom/100% 51% no-repeat}
+.stub{background:#153dc4;color:white;border-right:.4cqw dashed #f5f3d4;display:grid;place-content:center;gap:4cqw;justify-items:center}
+.stub svg{width:7.5cqw;height:7.5cqw;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.punches{display:flex;gap:.8cqw}.punches i{width:.9cqw;height:2.8cqw;background:#a6c9ff;transform:skewX(-23deg)}
+.body{padding:2.2cqw 3.2cqw;font:400 4.05cqw/1.12 Golos,Arial,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;color:#3d555f;font:400 2.45cqw/1 Plex,monospace;letter-spacing:.06em}
+.stations{display:flex;align-items:center;gap:.9cqw;background:linear-gradient(#a9b8bd,#a9b8bd) center/100% .24cqw no-repeat}
+.stations i{width:1.45cqw;height:1.45cqw;border:.22cqw solid #778a92;background:#fffdf2;border-radius:50%}.stations i.passed{background:#1745cd;border-color:#1745cd}
+strong{display:block;font:680 5.3cqw/1.04 Golos,Arial,sans-serif;letter-spacing:-.055em;margin:1.45cqw 0 .8cqw}
+p{margin:0;letter-spacing:-.022em}

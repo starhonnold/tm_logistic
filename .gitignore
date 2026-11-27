@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+.hyperframes/
+*.log
+.env
+.env.*
+!.env.example
+/.taste-skill/
+/TM-Logistic-SpaceWeb/
+/TM-Logistic-SpaceWeb.zip
+/TM-Logistic-*.mp4
+/research/*
+!/research/check_site.py
+/motion/evidence/
